@@ -50,7 +50,7 @@ data:
           mode: none
     - factory: omega.data.transforms:WAMModelTransform
       options:
-        include_state: false
+        include_state: true
         resize:
           size:
           - 270
